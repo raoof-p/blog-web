@@ -1,0 +1,16 @@
+{
+    "blogs":[
+        {
+            "title": " flutter",
+            "description": "Build mobile apps from one codebase",
+            "author":"Raoof",
+            "id": 2
+        },
+         {
+            "title": "react",
+            "description": "Build interactive web user interfaces.",
+            "author":"sara",
+            "id": 3
+        }
+    ]
+}
